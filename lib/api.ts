@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // AWS Cloud (Primary) with Render backup
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://api.instantllycards.com';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://backend.instantllycards.com';
 // const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8080';
 const BACKUP_API_URL = 'https://instantlly-cards-backend-6ki0.onrender.com';
 

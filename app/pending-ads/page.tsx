@@ -114,7 +114,7 @@ export default function PendingAdsPage() {
 
   const getImageUrl = (adId: string, type: 'bottom' | 'fullscreen') => {
     // Use staging server (same as mobile app)
-    const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://api-test.instantllycards.com';
+    const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://backend.instantllycards.com';
     return `${baseUrl}/api/ads/image/${adId}/${type}`;
   };
 
